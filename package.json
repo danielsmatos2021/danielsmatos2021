@@ -1,0 +1,28 @@
+{
+  "name": "child-management-system",
+  "version": "1.0.0",
+  "description": "Sistema de gestão de cadastro de crianças com reconhecimento facial",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "web",
+    "mobile",
+    "shared"
+  ],
+  "scripts": {
+    "backend": "npm run dev --workspace=backend",
+    "web": "npm run dev --workspace=web",
+    "mobile": "npm run start --workspace=mobile",
+    "install:all": "npm install && cd backend && npm install && cd ../web && npm install && cd ../mobile && npm install",
+    "build": "npm run build --workspace=backend && npm run build --workspace=web"
+  },
+  "keywords": [
+    "child-management",
+    "facial-recognition",
+    "react",
+    "react-native",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT"
+}
